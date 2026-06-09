@@ -21,8 +21,7 @@ To create storage buckets, upload files, organize folders, and manage object acc
 - Configured public access permissions
 
 ### Evidence
-[View Screenshot]
-
+![alt](https://github.com/ummasalmaj2004-netizen/google-cloud-foundations-portfolio/blob/main/Module-2-Storage-and-Databases/Module-2-Storage-and-Databases/Lab-01-Cloud-Storage-Qwik-Start-CLI-SDK/1.PNG)
 ### Reflection
 I learned how Cloud Storage provides scalable object storage and how to manage resources using command-line tools.
 
@@ -41,8 +40,9 @@ To understand managed database services in Google Cloud.
 - Executed SQL commands
 
 ### Evidence
-[View Screenshot]
+![alt](https://github.com/ummasalmaj2004-netizen/google-cloud-foundations-portfolio/blob/main/Module-2-Storage-and-Databases/Module-2-Storage-and-Databases/Lab-02-Cloud-SQL-for-MySQL-Qwik-Start/2.PNG
 
+)
 ### Reflection
 This lab improved my understanding of cloud-hosted relational databases and SQL administration.
 
@@ -61,8 +61,7 @@ To understand how APIs enable communication between applications and cloud servi
 - Examined authentication methods
 
 ### Evidence
-[View Screenshot]
-
+![alt](https://github.com/ummasalmaj2004-netizen/google-cloud-foundations-portfolio/blob/main/Module-2-Storage-and-Databases/Module-2-Storage-and-Databases/Lab-03-Introduction-to-APIs-in-Google-Cloud/3.PNG)
 ### Reflection
 I learned how APIs provide secure access to cloud resources and enable automation.
 
@@ -81,8 +80,7 @@ To understand asynchronous messaging systems.
 - Pulled messages using Python
 
 ### Evidence
-[View Screenshot]
-
+![alt](https://github.com/ummasalmaj2004-netizen/google-cloud-foundations-portfolio/blob/main/Module-2-Storage-and-Databases/Module-2-Storage-and-Databases/Lab-04-Pub-Sub-Qwik-Start-Python/4.PNG)
 ### Reflection
 This lab demonstrated how cloud applications exchange information reliably using messaging services.
 
@@ -101,8 +99,7 @@ To understand authentication and access control for cloud applications.
 - Verified authenticated access
 
 ### Evidence
-[View Screenshot]
-
+![alt](https://github.com/ummasalmaj2004-netizen/google-cloud-foundations-portfolio/blob/main/Module-2-Storage-and-Databases/Module-2-Storage-and-Databases/Lab-05-User-Authentication-Identity-Aware-Proxy/5.PNG)
 ### Reflection
 I learned how IAP protects applications by verifying user identities before granting access.
 
@@ -121,8 +118,7 @@ To understand user roles, permissions, and access management.
 - Managed resource security
 
 ### Evidence
-[View Screenshot]
-
+![alt](https://github.com/ummasalmaj2004-netizen/google-cloud-foundations-portfolio/blob/main/Module-2-Storage-and-Databases/Module-2-Storage-and-Databases/Lab-06-Cloud-IAM-Qwik-Start/6.PNG)
 ### Reflection
 This lab reinforced the importance of the principle of least privilege when securing cloud environments.
 
