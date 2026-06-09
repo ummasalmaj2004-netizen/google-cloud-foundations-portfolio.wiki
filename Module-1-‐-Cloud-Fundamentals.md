@@ -42,7 +42,7 @@ To learn how to manage cloud resources through command-line commands.
 - Verified project settings
 
 ### Evidence
-![alt](url)
+![alt](https://github.com/ummasalmaj2004-netizen/google-cloud-foundations-portfolio/blob/main/Module-1-Cloud-Fundamentals/Module-1-Cloud-Fundamentals/Lab-02-Getting-Started-with-Cloud-Shell-and-gcloud/gertt.png)
 ### Reflection
 I learned how Cloud Shell provides a convenient environment for managing cloud resources.
 
