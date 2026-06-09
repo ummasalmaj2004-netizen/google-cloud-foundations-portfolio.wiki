@@ -21,7 +21,7 @@ To understand how to navigate Google Cloud services and use the lab environment.
 - Learned lab navigation
 
 ### Evidence
-Module-1-Cloud-Fundamentals/Module-1-Cloud-Fundamentals/Lab-01-A-Tour-of-Google-Cloud-Hands-on-Labs/a tour.png
+![alt](https://github.com/ummasalmaj2004-netizen/google-cloud-foundations-portfolio/blob/main/Module-1-Cloud-Fundamentals/Module-1-Cloud-Fundamentals/Lab-01-A-Tour-of-Google-Cloud-Hands-on-Labs/a%20tour.png)
 ### Reflection
 This lab helped me understand the Google Cloud environment and prepared me for future labs.
 
