@@ -49,15 +49,86 @@ I learned how Cloud Shell provides a convenient environment for managing cloud r
 ### Lab 03
 Create a Virtual Machine
 
+### Summary
+This lab introduced Google Compute Engine and demonstrated how to create and manage a virtual machine instance.
+
+### Objective
+To learn how to provision and access virtual machines in Google Cloud.
+
+### Key Configurations
+- Created a Compute Engine VM instance
+- Selected machine type and region
+- Connected to VM using SSH
+- Verified VM functionality
+
+### Evidence
+[View Screenshot](PASTE_SCREENSHOT_LINK_HERE)
+
+### Reflection
+I learned how virtual machines are created and managed in Google Cloud. This lab helped me understand the foundation of cloud infrastructure and compute services.
+
 ### Lab 04
-App Engine: Qwik Start - Python
+## Lab 04: App Engine: Qwik Start - Python
+
+### Summary
+This lab demonstrated how to deploy a Python web application using Google App Engine.
+
+### Objective
+To understand Platform as a Service (PaaS) and application deployment in Google Cloud.
+
+### Key Configurations
+- Enabled App Engine
+- Configured App Engine environment
+- Deployed a Python application
+- Verified application deployment
+
+### Evidence
+[View Screenshot](PASTE_SCREENSHOT_LINK_HERE)
+
+### Reflection
+I learned how App Engine simplifies application hosting by automatically managing infrastructure and scaling.
 
 ### Lab 05
 Cloud Run Functions: Qwik Start - Command Line
 
+### Summary
+This lab introduced serverless computing through Cloud Run Functions.
+
+### Objective
+To learn how to deploy and test event-driven cloud functions.
+
+### Key Configurations
+- Created a Cloud Run Function
+- Configured HTTP trigger
+- Deployed function through Cloud Shell
+- Tested function response
+
+### Evidence
+[View Screenshot](PASTE_SCREENSHOT_LINK_HERE)
+
+### Reflection
+I learned how serverless functions allow developers to run code without managing servers, reducing operational complexity.
+
 ### Lab 06
 Google Kubernetes Engine: Qwik Start
 
+### Summary
+This lab introduced Kubernetes and Google Kubernetes Engine (GKE) for deploying containerized applications.
+
+### Objective
+To learn how to create a Kubernetes cluster and deploy workloads.
+
+### Key Configurations
+- Created a GKE cluster
+- Deployed a containerized application
+- Exposed the application using a service
+- Verified cluster operation
+
+### Evidence
+[View Screenshot](PASTE_SCREENSHOT_LINK_HERE)
+
+### Reflection
+I learned how Kubernetes manages containerized applications and provides scalability, reliability, and orchestration capabilities.
 ---
 
 ## Skills Developed
