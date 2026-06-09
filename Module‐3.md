@@ -1,28 +1,30 @@
-# Module 3 – Networking and Security
+# Module 3: Networking and Security
 
 ## Overview
 
-This module explores networking, firewall configuration, load balancing, monitoring, and cloud security.
+This module focused on network design, access control, monitoring, and application security.
 
 ## Labs Completed
 
-1. Multiple VPC Networks
-2. VPC Networks – Controlling Access
-3. Configure an Application Load Balancer with Google Cloud Armor
-4. Cloud Monitoring: Qwik Start
+### Lab 01
+Multiple VPC Networks (GSP211)
 
-## Skills Gained
+### Lab 02
+VPC Networks - Controlling Access (GSP213)
 
-* VPC Networking
-* Firewall Rules
-* Load Balancing
-* Cloud Armor Security
-* Monitoring and Logging
+### Lab 03
+Configure an Application Load Balancer with Google Cloud Armor (GSP215)
 
-## Key Technologies
+### Lab 04
+Cloud Monitoring: Qwik Start (GSP089)
 
-* VPC
-* Firewall Rules
-* Cloud Armor
-* Load Balancer
-* Cloud Monitoring
+---
+
+## Skills Developed
+
+- VPC Networks
+- Firewall Rules
+- Load Balancing
+- Cloud Armor
+- Monitoring
+- Security Management
