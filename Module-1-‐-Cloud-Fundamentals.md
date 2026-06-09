@@ -62,8 +62,7 @@ To learn how to provision and access virtual machines in Google Cloud.
 - Verified VM functionality
 
 ### Evidence
-[View Screenshot](PASTE_SCREENSHOT_LINK_HERE)
-
+![alt](https://github.com/ummasalmaj2004-netizen/google-cloud-foundations-portfolio/blob/main/Module-1-Cloud-Fundamentals/Module-1-Cloud-Fundamentals/Lab-03-Create-a-Virtual-Machine/VM.PNG)
 ### Reflection
 I learned how virtual machines are created and managed in Google Cloud. This lab helped me understand the foundation of cloud infrastructure and compute services.
 
@@ -83,8 +82,7 @@ To understand Platform as a Service (PaaS) and application deployment in Google 
 - Verified application deployment
 
 ### Evidence
-[View Screenshot](PASTE_SCREENSHOT_LINK_HERE)
-
+![alt](https://github.com/ummasalmaj2004-netizen/google-cloud-foundations-portfolio/blob/main/Module-1-Cloud-Fundamentals/Module-1-Cloud-Fundamentals/Lab-04-App-Engine-Qwik-Start-Python/README.md)
 ### Reflection
 I learned how App Engine simplifies application hosting by automatically managing infrastructure and scaling.
 
@@ -104,8 +102,7 @@ To learn how to deploy and test event-driven cloud functions.
 - Tested function response
 
 ### Evidence
-[View Screenshot](PASTE_SCREENSHOT_LINK_HERE)
-
+![alt](https://github.com/ummasalmaj2004-netizen/google-cloud-foundations-portfolio/blob/main/Module-1-Cloud-Fundamentals/Module-1-Cloud-Fundamentals/Lab-05-Cloud-Run-Functions-Qwik-Start-Command-Line/Module-1-Cloud-Fundamentals/Lab-05-Cloud-Run-Functions-Qwik-Start-Command-Line/screenshots/cloud.PNG)
 ### Reflection
 I learned how serverless functions allow developers to run code without managing servers, reducing operational complexity.
 
@@ -125,8 +122,7 @@ To learn how to create a Kubernetes cluster and deploy workloads.
 - Verified cluster operation
 
 ### Evidence
-[View Screenshot](PASTE_SCREENSHOT_LINK_HERE)
-
+![alt](https://github.com/ummasalmaj2004-netizen/google-cloud-foundations-portfolio/blob/main/Module-1-Cloud-Fundamentals/Module-1-Cloud-Fundamentals/Lab-06-Google-Kubernetes-Engine-Qwik-Start/Module-1-Cloud-Fundamentals/Lab-06-Google-Kubernetes-Engine-Qwik-Start/screenshots/google.PNG)
 ### Reflection
 I learned how Kubernetes manages containerized applications and provides scalability, reliability, and orchestration capabilities.
 ---
