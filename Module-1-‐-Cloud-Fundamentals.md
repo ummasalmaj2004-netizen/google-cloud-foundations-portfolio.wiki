@@ -21,9 +21,10 @@ To understand how to navigate Google Cloud services and use the lab environment.
 - Learned lab navigation
 
 ### Evidence
-![alt](url)
+![alt](a tour.png)
 ### Reflection
 This lab helped me understand the Google Cloud environment and prepared me for future labs.
+
 
 
 ### Lab 02
